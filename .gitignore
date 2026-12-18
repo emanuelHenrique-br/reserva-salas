@@ -1,0 +1,30 @@
+# Build e dependencias resolvidas pelo Maven
+/target/
+/build/
+/bin/
+/lib/
+*.class
+*.jar
+*.zip
+
+# Dados locais e acessos de demonstracao
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+CADASTROS*.txt
+LEIA-ME-EP3.txt
+.env
+.env.*
+
+# Metadados locais das IDEs
+.classpath
+.project
+.settings/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+.DS_Store
+Thumbs.db

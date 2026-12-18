@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Servidor — interface",
+            "request": "launch",
+            "mainClass": "br.edu.utfpr.reservas.servidor.ServidorApp"
+        },
+        {
+            "type": "java",
+            "name": "Cliente — interface",
+            "request": "launch",
+            "mainClass": "br.edu.utfpr.reservas.cliente.ClienteApp"
+        }
+    ]
+}
