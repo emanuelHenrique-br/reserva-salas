@@ -1,5 +1,7 @@
 # Reserva de Salas
 
+[![Java CI](https://github.com/emanuelHenrique-br/reserva-salas/actions/workflows/ci.yml/badge.svg)](https://github.com/emanuelHenrique-br/reserva-salas/actions/workflows/ci.yml)
+
 Cliente e servidor **Java**, com comunicação **TCP/JSON**, interfaces **Swing** e persistência **SQLite**. Projeto da Entrega 3 de Sistemas Distribuídos da UTFPR.
 
 O cliente conecta ao IP e à porta escolhidos, consulta a agenda e gerencia reservas. O servidor autentica os usuários, aplica permissões, impede conflitos e mostra sessões e operações em tempo real.
