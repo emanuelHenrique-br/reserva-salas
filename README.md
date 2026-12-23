@@ -6,7 +6,13 @@ Cliente e servidor **Java**, com comunicação **TCP/JSON**, interfaces **Swing*
 
 O cliente conecta ao IP e à porta escolhidos, consulta a agenda e gerencia reservas. O servidor autentica os usuários, aplica permissões, impede conflitos e mostra sessões e operações em tempo real.
 
+## Demonstração visual
+
+### Cliente
+
 ![Cliente: consulta de salas e agenda](docs/imagens/cliente.png)
+
+### Servidor
 
 ![Servidor: acompanhamento das reservas](docs/imagens/servidor.png)
 
